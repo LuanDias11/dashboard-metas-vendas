@@ -50,7 +50,7 @@ Dashboard desenvolvido em **Power BI** para responder rapidamente:
 ---
 
 ## Arquivos
-- `.pbix` do dashboard
+- `Dashboard de Metas.pbix` do dashboard
 - `preview_*.png` (capturas das páginas)
 
 ---
