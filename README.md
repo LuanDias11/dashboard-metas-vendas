@@ -56,5 +56,5 @@ Dashboard desenvolvido em **Power BI** para responder rapidamente:
 ---
 
 ## Autor
-**Seu Nome**  
+**Luan Dias**  
 LinkedIn: https://www.linkedin.com/in/luanfrancadias
